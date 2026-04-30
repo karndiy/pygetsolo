@@ -1,0 +1,9 @@
+# Ignore manga images folder
+solo-leveling/
+
+# Python ignore
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
